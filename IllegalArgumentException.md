@@ -1,7 +1,6 @@
 # Checked Exception과 Unchecked Exception
 ![image](https://github.com/MTVSquad/service-operation/assets/94158097/6535a4c0-c732-4b43-84b0-3ad23e2d4336)
 
-ㅇㅇ
 
 ```
     private void validateNickname(String nickname) {
