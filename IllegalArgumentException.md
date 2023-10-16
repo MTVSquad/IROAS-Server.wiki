@@ -1,3 +1,7 @@
+# Checked Exception과 Unchecked Exception
+![image](https://github.com/MTVSquad/service-operation/assets/94158097/6535a4c0-c732-4b43-84b0-3ad23e2d4336)
+
+
 ```
     private void validateNickname(String nickname) {
 
@@ -15,3 +19,6 @@
 
 
 IllegalArgumentException은 uncheck Exception이라서 Runtime Error가 발생하지 않음
+
+## 참고
+https://devlog-wjdrbs96.tistory.com/351
