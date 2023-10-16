@@ -1,0 +1,1 @@
+https://velog.io/@hyg8702/OAuth%EB%9E%80-OAuth1-vs-OAuth2
