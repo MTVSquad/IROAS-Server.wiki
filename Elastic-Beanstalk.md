@@ -7,8 +7,7 @@
 cd /var/log/
 sudo chmod -R 775 web.stdout.log    // 읽기 권한 허용
 tail -f web.stdout.log              // 서버 로그 확인
-
-
+```
 
 ## SSH 접속 시 주의사항
 AWS에서 제공하는 기본 OS별 사용자 계정
