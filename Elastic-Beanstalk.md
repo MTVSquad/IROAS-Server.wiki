@@ -1,7 +1,13 @@
 ## 주의사항
-502 BAD GATEWAY
-
+### 502 BAD GATEWAY
 구성에서 SERVER_PORT를 애플리케이션의 PORT와 일치 시킬 것.
+
+### 서버 로그확인
+```
+cd /var/log/
+sudo chmod -R 775 web.stdout.log    // 읽기 권한 허용
+tail -f web.stdout.log              // 서버 로그 확인
+
 
 
 ## SSH 접속 시 주의사항
@@ -15,3 +21,6 @@ https://papababo.tistory.com/entry/EC2-Instance-%EC%9D%98-ssh-%EC%A0%91%EA%B7%BC
 
 Elasticbeanstalk 502 BAD GATEWAY <br></br>
 https://icthuman.tistory.com/entry/AWS-Elastic-Beanstalk-%EB%B0%B0%ED%8F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85Azure-WebApp%EA%B3%BC-%EA%B0%84%EB%8B%A8%EB%B9%84%EA%B5%90
+
+READ 권한 허용 <br></br>
+https://velog.io/@jaehyeon23/open-for-write-permission-denied
