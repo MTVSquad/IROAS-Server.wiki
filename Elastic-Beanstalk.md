@@ -23,3 +23,6 @@ https://icthuman.tistory.com/entry/AWS-Elastic-Beanstalk-%EB%B0%B0%ED%8F%AC-%ED%
 
 READ 권한 허용 <br></br>
 https://velog.io/@jaehyeon23/open-for-write-permission-denied
+
+RDS 환경설정 확인 <br></br>
+https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/java-rds.html
