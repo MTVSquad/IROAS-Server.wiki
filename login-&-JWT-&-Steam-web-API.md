@@ -18,3 +18,6 @@ https://steamcommunity.com/dev
 
 ISteamUser
 https://partner.steamgames.com/doc/api/ISteamUser#GetAuthTicketForWebApi
+
+Steam 웹 API 키 발급
+![Frame 2 (1)](https://github.com/MTVSquad/IROAS-Server/assets/94158097/f86b2116-0357-4fa3-8d8e-93f8b0b2f036)
