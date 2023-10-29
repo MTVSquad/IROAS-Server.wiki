@@ -19,6 +19,9 @@ AWS에서 제공하는 ip, port, id, password 이용해서 연결.
 
 ![image](https://github.com/MTVSquad/IROAS-Server/assets/94158097/4c063fec-bfa7-4dc9-b5a6-36521640f506)
 
+### 이슈
+#39 [REFACTOR] AWS EB 로그 Timezone KST로 변경
+
 
 참고
 
