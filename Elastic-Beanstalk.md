@@ -22,10 +22,10 @@ AWS에서 제공하는 ip, port, id, password 이용해서 연결.
 ### 이슈
 [[REFACTOR] AWS EB 로그 Timezone KST로 변경](https://github.com/MTVSquad/IROAS-Server/issues/39)
 
-## 추가사항
+### 추가사항
 https://shinsunyoung.tistory.com/114
 
-참고
+### 참고
 
 AWS에서 제공하는 기본 OS별 사용자 계정 모음<br></br>
 https://papababo.tistory.com/entry/EC2-Instance-%EC%9D%98-ssh-%EC%A0%91%EA%B7%BC%EC%8B%9C-OS%EB%B3%84-%EA%B8%B0%EB%B3%B8-username#google_vignette
