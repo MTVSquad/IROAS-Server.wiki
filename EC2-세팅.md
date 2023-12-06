@@ -1,3 +1,5 @@
+비용문제로 서버를 이관하는 과정에서 EBT를 권한 문제로 세팅하지 못하는 문제가 발생하여 EC2 인스턴스를 세팅하게 되었음
+
 # apt update & java install
 `
 sudo apt update -y
