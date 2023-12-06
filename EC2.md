@@ -9,14 +9,15 @@ java -version
 `
 sudo chmod 777 /etc/profile
 `
-/etc/profile 파일에서 다음 구문 추가
-export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/bin/java
-export PATH=$PATH:$JAVA_HOME/bin
-export CLASSPATH=$JAVA_HOME/jre/lib:$JAVA_HOME/lib/tools.jar
-export RDS_HOSTNAME=호스트IP
-export RDS_PORT=포트번호
-export RDS_USERNAME=아이디
-export RDS_PASSWORD=비밀번호
+
+/etc/profile 파일에서 다음 구문 추가 <br/>
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/bin/java <br/>
+export PATH=$PATH:$JAVA_HOME/bin <br/>
+export CLASSPATH=$JAVA_HOME/jre/lib:$JAVA_HOME/lib/tools.jar <br/>
+export RDS_HOSTNAME=호스트IP <br/>
+export RDS_PORT=포트번호 <br/>
+export RDS_USERNAME=아이디 <br/>
+export RDS_PASSWORD=비밀번호 <br/>
 
 # 애플리케이션 실행
 `
