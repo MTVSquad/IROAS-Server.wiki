@@ -29,17 +29,17 @@ nohup java -jar iroas-v.0.13.jar &
 https://wotres.tistory.com/entry/Chmod-777-755-%EC%9D%98%EB%AF%B8-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95 <br/>
 
 nohup <br/>
-https://rapil.tistory.com/2
-https://blog.acronym.co.kr/555
-https://joonyon.tistory.com/entry/%EC%89%BD%EA%B2%8C-%EC%84%A4%EB%AA%85%ED%95%9C-nohup-%EA%B3%BC-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%82%AC%EC%9A%A9%EB%B2%95
-https://blog.acronym.co.kr/555
+https://rapil.tistory.com/2  <br/>
+https://blog.acronym.co.kr/555 <br/>
+https://joonyon.tistory.com/entry/%EC%89%BD%EA%B2%8C-%EC%84%A4%EB%AA%85%ED%95%9C-nohup-%EA%B3%BC-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%82%AC%EC%9A%A9%EB%B2%95 <br/>
+https://blog.acronym.co.kr/555 <br/>
 
 EC2 <br/>
-https://velog.io/@jonghyun3668/SpringBoot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-EC2-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0
-https://velog.io/@cws0718/EC2-%EC%84%A4%EC%B9%98%EC%84%A4%EC%A0%95-%EB%AA%A8%EC%9D%8C
+https://velog.io/@jonghyun3668/SpringBoot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-EC2-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0 <br/>
+https://velog.io/@cws0718/EC2-%EC%84%A4%EC%B9%98%EC%84%A4%EC%A0%95-%EB%AA%A8%EC%9D%8C <br/>
 
 JAVA <br/>
-https://gaemi606.tistory.com/entry/AWS-EC2%EC%97%90-JAVA%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95
+https://gaemi606.tistory.com/entry/AWS-EC2%EC%97%90-JAVA%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95 <br/>
 
 Linux PID 확인 명령어 <br/>
-https://codechacha.com/ko/linux-ps/
+https://codechacha.com/ko/linux-ps/ <br/>
