@@ -27,6 +27,9 @@ https://shinsunyoung.tistory.com/114
 
 ### 참고
 
+Elastic Beanstalk 개발자 안내서
+https://docs.aws.amazon.com/ko_kr/elasticbeanstalk/latest/dg/environments-cfg-softwaresettings.html#environments-cfg-softwaresettings-console
+
 AWS에서 제공하는 기본 OS별 사용자 계정 모음<br></br>
 https://papababo.tistory.com/entry/EC2-Instance-%EC%9D%98-ssh-%EC%A0%91%EA%B7%BC%EC%8B%9C-OS%EB%B3%84-%EA%B8%B0%EB%B3%B8-username#google_vignette
 
