@@ -57,3 +57,6 @@ Linux PID 확인 명령어 <br/>
 
 yum:command not found
 - https://investechnews.com/sudo-yum-command-not-found/
+
+포트포워딩 & 포트 리다이렉트
+- https://pgmjun.tistory.com/53
