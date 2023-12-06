@@ -24,7 +24,7 @@ export RDS_PASSWORD=비밀번호 <br/>
 nohup java -jar iroas-v.0.13.jar &
 `
 
-### 참고
+# 참고
 권한 <br/>
 - https://wotres.tistory.com/entry/Chmod-777-755-%EC%9D%98%EB%AF%B8-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95 <br/>
 
