@@ -26,6 +26,12 @@ export RDS_PASSWORD=비밀번호 <br/>
 iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 5000
 `
 
+# 시간대 변경
+`
+sudo timedatectl set-timezone Asia/Seoul
+`
+이슈 #11 참고
+
 # 애플리케이션 실행
 `
 nohup java -jar iroas-v.0.13.jar &
