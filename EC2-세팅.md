@@ -30,7 +30,7 @@ iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 50
 `
 sudo timedatectl set-timezone Asia/Seoul
 `
-이슈 #11 참고
+이슈 #39 참고
 
 # 애플리케이션 실행
 `
