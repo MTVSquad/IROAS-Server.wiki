@@ -42,6 +42,13 @@ EC2 <br/>
 
 JAVA <br/>
 - https://gaemi606.tistory.com/entry/AWS-EC2%EC%97%90-JAVA%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95 <br/>
+- https://davelogs.tistory.com/71
 
 Linux PID 확인 명령어 <br/>
 - https://codechacha.com/ko/linux-ps/ <br/>
+
+.Xauthority does not exist
+- https://seogilang.tistory.com/2163
+
+yum:command not found
+- https://investechnews.com/sudo-yum-command-not-found/
