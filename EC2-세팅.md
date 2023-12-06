@@ -21,6 +21,11 @@ export RDS_PORT=포트번호 <br/>
 export RDS_USERNAME=아이디 <br/>
 export RDS_PASSWORD=비밀번호 <br/>
 
+# 포트 리다이렉트
+`
+iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 5000
+`
+
 # 애플리케이션 실행
 `
 nohup java -jar iroas-v.0.13.jar &
