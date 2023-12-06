@@ -1,0 +1,44 @@
+# apt update & java install
+`
+sudo apt update -y
+sudo apt install openjdk-11-jre-headless
+java -version
+`
+
+# 환경변수 세팅
+`
+sudo chmod 777 /etc/profile
+`
+/etc/profile 파일에서 다음 구문 추가
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/bin/java
+export PATH=$PATH:$JAVA_HOME/bin
+export CLASSPATH=$JAVA_HOME/jre/lib:$JAVA_HOME/lib/tools.jar
+export RDS_HOSTNAME=호스트IP
+export RDS_PORT=포트번호
+export RDS_USERNAME=아이디
+export RDS_PASSWORD=비밀번호
+
+# 애플리케이션 실행
+`
+nohup java -jar iroas-v.0.13.jar &
+`
+
+### 참고
+
+https://wotres.tistory.com/entry/Chmod-777-755-%EC%9D%98%EB%AF%B8-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95
+
+nohup
+https://rapil.tistory.com/2
+https://blog.acronym.co.kr/555
+https://joonyon.tistory.com/entry/%EC%89%BD%EA%B2%8C-%EC%84%A4%EB%AA%85%ED%95%9C-nohup-%EA%B3%BC-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%82%AC%EC%9A%A9%EB%B2%95
+https://blog.acronym.co.kr/555
+
+EC2
+https://velog.io/@jonghyun3668/SpringBoot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-EC2-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0
+https://velog.io/@cws0718/EC2-%EC%84%A4%EC%B9%98%EC%84%A4%EC%A0%95-%EB%AA%A8%EC%9D%8C
+
+JAVA
+https://gaemi606.tistory.com/entry/AWS-EC2%EC%97%90-JAVA%EC%84%A4%EC%B9%98-%EB%B0%8F-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95
+
+Linux PID 확인 명령어
+https://codechacha.com/ko/linux-ps/
